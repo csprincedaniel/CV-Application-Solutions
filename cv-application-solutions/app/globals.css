@@ -1,0 +1,83 @@
+/* ---------- MAIN LAYOUT ---------- */
+#main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ---------- SETTINGS ---------- */
+#main > div:nth-child(1) {
+    flex: 0.8;
+    background-color: #ffcdcd; /* pink */
+    border-radius: 12px;
+    padding: 15px;
+    color: #800000;
+}
+
+/* ---------- BUILDER ---------- */
+#main > div:nth-child(2) {
+    flex: 1.5;
+    background-color: #cce0ff; /* light blue */
+    border-radius: 12px;
+    padding: 15px;
+    color: #003366;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #003366;
+    margin-bottom: 10px;
+}
+
+/* ---------- CV ---------- */
+#main > div:nth-child(3) {
+    flex: 3;
+    background-color: #d1ffd1; /* light green */
+    border-radius: 12px;
+    padding: 20px;
+    color: #006600;
+}
+
+#section1 h1 {
+    margin: 0 0 5px 0;
+    font-size: 2rem;
+    color: #004400; /* dark green */
+}
+
+#section1 p {
+    margin: 2px 0;
+    color: #006600;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #003300;
+    border-bottom: 2px solid #00cc00;
+    padding-bottom: 5px;
+}
+
+.education-info-group,
+.experience-info-group {
+    margin-bottom: 10px;
+}
+
+.dates {
+    font-weight: bold;
+    color: #009900;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #ff9900;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc7a00;
+}
